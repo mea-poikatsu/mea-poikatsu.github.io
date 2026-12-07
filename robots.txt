@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mea-poikatsu.github.io/poinavia/sitemap-index.xml
+Sitemap: https://mea-poikatsu.github.io/poigamequest/sitemap.xml
+Sitemap: https://mea-poikatsu.github.io/poilinka/sitemap-index.xml
